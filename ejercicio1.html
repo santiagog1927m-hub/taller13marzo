@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/style.css">
+    <title>formularios1</title>
+</head>
+<body>
+
+    <h1>formulario 1 usando metodo post </h1>
+
+    <br>
+
+    <form action="procesar.php"method="post">
+
+        <label for="Nombre">Nombre : </label>
+        <input type="text"id="Nombre"name="Nombre">
+
+    </form>
+
+    <br>
+
+    <form action="procesar.php"method="post">
+         <label for="Correo">Correo :</label>
+         <input type="email"id="Correo"name=correo>
+         
+    </form>
+
+    <br>
+
+    <form action="procesar.php"method="post">
+
+        <label for="Contraseña">Contraseña : </label>
+        <input type="password"id="Contraseña"name=Contraseña>
+
+    </form>
+
+    <br>
+
+    <form action="procesar.php"method="post">
+
+        <button type="submit">Enviar</button>
+
+    </form>
+
+    <h2>formulario utilizando metodo get</h2>
+
+    <br>
+    <br>
+
+    <form action="procesar.php"method="get">
+
+        <label for="Nombre">Nombre:</label>
+        <input type="text"id="nombre"name="Nombre">
+
+        <br>
+        <br>
+
+        <label for="Ciudad">Ciudad</label>
+        <input type="text"id="Ciudad"name="Ciudad">
+        <br>
+        <br>
+        <button type="submit">Enviar</button>
+        <!--los datos se añaden al final de la dirección-->
+
+    </form>
+    <br>
+    <br>
+
+    <h3>ejercicio 3 uso de autocomplete</h3>
+
+    <form autocomplete="on">
+
+    <label for="Nombre">Nombre : </label>
+    <input type="text" id="nombre1" name="Nombre">
+
+    <br>
+    <br>
+
+    <label for="Correo">Correo :</label>
+    <input type="email"id="Correo1"name=correo >
+
+    <br>
+    <br>
+
+    <label for="telefono">telefono: </label>
+    <input type="tel" id="telefono1" name="telefono">
+
+    </form>
+    
+    <br>
+    <br>
+
+    <h4>off</h4>
+
+    <form autocomplete="off">
+
+    <label for="Nombre">Nombre : </label>
+    <input type="text" id="nombre" name="Nombre">
+
+    <br>
+    <br>
+
+    <label for="Correo">Correo :</label>
+    <input type="email"id="Correo"name=correo>
+
+    <br>
+    <br>
+
+    <label for="telefono">telefono: </label>
+    <input type="tel" id="telefono" name="telefono">
+
+    </form>
+
+    <h3>nueva pesteña</h3>
+
+    <form action="procesar.php" method="get" target="_blank">
+
+
+        <label  for="Nombre">Nombre:</label>
+        <input type="text"  id="Nombre" name="Nombre" autocomplete="on">
+
+        <br>
+        <br>
+
+        <label for="Correo">Correo:</label>
+        <input type="text" id="correo" name="Correo" autocomplete="on">
+
+        <br>
+        <br>
+
+        <label for="Telefono">Telefono</label>
+        <input type="tel" id="Telefono" name="Telefono" autocomplete="on">
+
+        <br>
+        <br>
+        
+        <button type="submit">Enviar</button>
+
+        </form>
+        <br>
+        <br>
+        <form action="https://www.google.com/search" method="get" target="_blank">
+        <label for="Buscar">Buscar</label>
+        <input type="search" name="buscar" placeholder="buscar">
+        <button type="submit">Buscar</button>
+
+        <form action="procesar.php" method="get" target="_blank">
+  
+
+    </form>
+
+    <h3>formulario completo</h3>
+    
+    <form action="procesar.php" method="post" autocomplete="on">
+
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+
+    <br>
+    <br>
+
+    <label for="correo">Correo:</label>
+    <input type="email" id="correo" name="correo" required>
+
+    <br>
+    <br>
+
+    <label for="contrasena">Contraseña:</label>
+    <input type="password" id="contrasena" name="contrasena" required>
+
+    <br>
+    <br>
+
+    <label for="edad">Edad:</label>
+    <input type="number" id="edad" name="edad">
+
+    <br>
+    <br>
+
+    <label for="fecha">Fecha de nacimiento:</label>
+    <input type="date" id="fecha" name="fecha">
+
+    <br>
+    <br>
+
+    <button type="submit">Enviar</button>
+
+</form>
+
+
+    
+</body>
+</html>
